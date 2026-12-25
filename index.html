@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-7WFCLRBCLauQh7OV3TCpzIQycA4hbD3AHJ4gSbb2Q2I='; style-src 'unsafe-inline'; connect-src https://raw.githubusercontent.com; frame-src blob:; base-uri 'none'; form-action 'none'">
+<title>582 · Copy Polymarket</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#142c41;font:15px system-ui}main{min-height:100dvh;display:grid;place-items:center;padding:20px}
+form{padding:clamp(22px,6vw,42px);width:min(430px,100%);background:white;border-radius:18px;box-shadow:0 10px 44px #193c5812}
+h1{font-size:26px;letter-spacing:-.8px;margin:22px 0 7px}p{color:#53697c;line-height:1.55;margin:4px 0 20px}label{font-size:14px;display:block}
+input,button{font:inherit;accent-color:#007964}input[type=password]{padding:12px;border:1px solid #b9c8d2;border-radius:8px;width:100%;margin:8px 0 14px}
+button{border:0;background:#057661;color:white;border-radius:8px;padding:12px;font-weight:600;cursor:pointer}
+form button{width:100%;margin-top:19px}button:disabled{opacity:.6}output{display:block;font-size:13px;margin-top:12px;color:#a4452a}
+[hidden]{display:none!important}aside{background:#10233c;color:#c4d9e8;display:flex;align-items:center;gap:8px;padding:6px 3%;height:48px;font-size:12px}
+aside button{font-size:12px;padding:8px 10px;white-space:nowrap}#status{margin-right:auto}iframe{display:block;border:0;width:100%;height:calc(100dvh - 48px)}
+aside{background:#f6f8f8;color:#56666b;height:40px}aside button{background:transparent;color:#345550;font-weight:500;padding:4px}iframe{height:calc(100dvh - 40px)}</style>
+<main><form>
+<svg width="44" height="44" viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#112942"/><path d="M12 31V21m10 10V12m10 19V17" stroke="#54e0bb" stroke-width="5"/></svg>
+<h1>582 · Copy Polymarket</h1>
+<p>Open your private Polymarket → Kalshi snapshot. Decryption happens on this device.</p>
+<input hidden id="password">
+<label><input type="checkbox" id="remember"> Remember on this trusted device</label>
+<button id="unlock">Unlock dashboard</button><output id="error" role="status"></output>
+</form></main>
+<section hidden><aside><span id="status"></span><button id="refresh">Refresh</button><button id="lock">Lock &amp; forget</button></aside><iframe title="Dashboard" sandbox="allow-scripts allow-downloads"></iframe></section>
+<script src="unlock.js"></script>
+</html>
