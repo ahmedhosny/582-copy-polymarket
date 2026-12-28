@@ -43,7 +43,7 @@ async function decrypt(bytes,pass,stored){
 async function load(pass,manual=true){
  if(busy)return;
  busy=true;get('unlock').disabled=true;get('error').textContent='';
- const status=get('status');status.textContent='Checking for updates…';
+ const status=get('status');status.textContent='';
  let downloaded=false;
  try{
   const r=await fetch(source+'?v='+Date.now(),{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
@@ -58,7 +58,7 @@ async function load(pass,manual=true){
    if(old)URL.revokeObjectURL(old);
    select('main').hidden=true;select('section').hidden=false;
   }
-  status.textContent='Checks every 15 min · '+new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+  status.textContent='';
   if(pass&&get('remember').checked){
    try{await storage(key)}catch{status.textContent='Device storage unavailable'}
   }

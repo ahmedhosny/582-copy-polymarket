@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Sthrbh8ztCJS75uLzmhZFDWLRM9NQ5CW1cEEQ8U2ox8=' 'sha256-ulfx3/A56HnLaS9zCrhURsVQM79s3gD3vo/zWy6R+9k='; style-src 'unsafe-inline'; connect-src https://raw.githubusercontent.com; frame-src blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-4+WrXqIeKlAqIMsvnhQShs85Sw1qi/At64uFr9Vno/Y=' 'sha256-S2o+as64YWvj96jMGi7rG26xqd+Bb2v/pASv1zy5bAQ='; style-src 'unsafe-inline'; connect-src https://raw.githubusercontent.com; frame-src blob:; base-uri 'none'; form-action 'none'">
 <title>582 · Copy Polymarket</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#142c41;font:15px system-ui}main{min-height:100dvh;display:grid;place-items:center;padding:20px}
@@ -14,15 +14,15 @@ button{border:0;background:#057661;color:white;border-radius:8px;padding:12px;fo
 form button{width:100%;margin-top:19px}button:disabled{opacity:.6}output{display:block;font-size:13px;margin-top:12px;color:#a4452a}
 [hidden]{display:none!important}aside{background:#10233c;color:#c4d9e8;display:flex;align-items:center;gap:8px;padding:6px 3%;height:48px;font-size:12px}
 aside button{font-size:12px;padding:8px 10px;white-space:nowrap}#status{margin-right:auto}iframe{display:block;border:0;width:100%;height:calc(100dvh - 48px)}
-aside{background:#f6f8f8;color:#56666b;height:40px}aside button{background:transparent;color:#345550;font-weight:500;padding:4px}iframe{height:calc(100dvh - 40px)}</style>
+aside{background:#f6f8f8;color:#56666b;height:40px}aside button{background:transparent;color:#345550;font-weight:500;padding:4px}iframe{height:calc(100dvh - 40px)}*{border-radius:0!important;box-shadow:none!important}aside{display:none}iframe{height:100dvh}#status:not(:empty){position:fixed;top:0;right:0;background:white;color:#914b19;padding:6px}</style>
 <main><form>
-<svg width="44" height="44" viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#112942"/><path d="M12 31V21m10 10V12m10 19V17" stroke="#54e0bb" stroke-width="5"/></svg>
+<svg width="44" height="44" viewBox="0 0 44 44"><rect width="44" height="44"  fill="#112942"/><path d="M12 31V21m10 10V12m10 19V17" stroke="#54e0bb" stroke-width="5"/></svg>
 <h1>582 · Copy Polymarket</h1>
 <p>Open your private Polymarket → Kalshi snapshot. Decryption happens on this device.</p>
 <input hidden id="password">
 <label><input type="checkbox" id="remember"> Remember on this trusted device</label>
 <button id="unlock">Unlock dashboard</button><output id="error" role="status"></output>
 </form></main>
-<section hidden><aside><span id="status"></span><button id="refresh">Refresh</button><button id="lock">Lock &amp; forget</button></aside><iframe title="Dashboard" sandbox="allow-scripts allow-downloads"></iframe></section>
-<script src="unlock.js"></script>
+<section hidden><span id="status"></span><aside hidden><button id="refresh">Refresh</button><button id="lock">Lock &amp; forget</button></aside><iframe title="Dashboard" sandbox="allow-scripts allow-downloads"></iframe></section>
+<script src="unlock.js?v=2"></script>
 </html>
